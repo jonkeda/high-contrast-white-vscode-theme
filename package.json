@@ -1,0 +1,23 @@
+{
+  "name": "high-contrast-white-theme",
+  "displayName": "High Contrast White",
+  "description": "A crisp light VS Code theme with white editors, black text, and high-contrast syntax colors.",
+  "version": "0.1.0",
+  "publisher": "local",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "High Contrast White",
+        "uiTheme": "hc-light",
+        "path": "./themes/high-contrast-white-color-theme.json"
+      }
+    ]
+  }
+}
